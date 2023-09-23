@@ -10,4 +10,6 @@ https://gist.github.com/gilbertalgordo
 
 [![Microsoft C++ Code Analysis](https://github.com/gilbertalgordo/openai-cookbook/actions/workflows/msvc.yml/badge.svg)](https://github.com/gilbertalgordo/openai-cookbook/actions/workflows/msvc.yml)
 
+[![CodeQL](https://github.com/gilbertalgordo/openai-cookbook/actions/workflows/codeql.yml/badge.svg)](https://github.com/gilbertalgordo/openai-cookbook/actions/workflows/codeql.yml)
+
 
